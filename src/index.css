@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Full-page background */
+body {
+  @apply bg-cover bg-center bg-fixed;
+  background-image: url('/bg.jpg'); /* your image in public/ */
+}
+
+/* Optional overlay for text readability */
+.section-overlay {
+  @apply bg-black/30; /* semi-transparent black overlay */
+}
